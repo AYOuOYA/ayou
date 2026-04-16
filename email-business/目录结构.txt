@@ -1,0 +1,212 @@
+卷 Data 的文件夹 PATH 列表
+卷序列号为 5695-73E6
+D:.
+│  .gitattributes
+│  .gitignore
+│  HELP.md
+│  mvnw
+│  mvnw.cmd
+│  pom.xml
+│  test.http
+│  目录结构.txt
+│  
+├─.idea
+│  │  .gitignore
+│  │  compiler.xml
+│  │  dataSources.local.xml
+│  │  dataSources.xml
+│  │  encodings.xml
+│  │  jarRepositories.xml
+│  │  misc.xml
+│  │  workspace.xml
+│  │  
+│  ├─dataSources
+│  │  │  ddb65244-3236-4248-9334-62a2fe76b565.xml
+│  │  │  
+│  │  └─ddb65244-3236-4248-9334-62a2fe76b565
+│  │      └─storage_v2
+│  │          └─_src_
+│  │              └─schema
+│  │                      information_schema.FNRwLQ.meta
+│  │                      mysql.osA4Bg.meta
+│  │                      performance_schema.kIw0nw.meta
+│  │                      sys.zb4BAA.meta
+│  │                      
+│  └─httpRequests
+│          2026-03-09T154948.500.json
+│          2026-03-09T154949.500.json
+│          2026-03-09T155004.500.json
+│          2026-03-09T155005.500.json
+│          2026-03-09T155136.500.json
+│          2026-03-09T155137.500.json
+│          2026-03-09T155151.500.json
+│          2026-03-09T155152.500.json
+│          2026-03-09T155618.500.json
+│          2026-03-09T155619.500.json
+│          2026-03-09T155624.500.json
+│          2026-03-09T155625.500.json
+│          2026-03-09T155752-1.200.json
+│          2026-03-09T155752.200.json
+│          2026-03-09T162722.200.json
+│          2026-03-09T163009.200.json
+│          2026-03-10T144450.200.json
+│          f-1.txt
+│          f-2.txt
+│          f-3.txt
+│          f-4.txt
+│          f-5.txt
+│          f.txt
+│          http-client.cookies
+│          http-requests-log.http
+│          
+├─.mvn
+│  └─wrapper
+│          maven-wrapper.properties
+│          
+├─src
+│  ├─main
+│  │  ├─java
+│  │  │  └─com
+│  │  │      └─business
+│  │  │          └─emailbusiness
+│  │  │              │  EmailBusinessApplication.java
+│  │  │              │  
+│  │  │              ├─common
+│  │  │              │      Result.java
+│  │  │              │      
+│  │  │              ├─config
+│  │  │              │      CorsConfig.java
+│  │  │              │      EmailReceiveConfig.java
+│  │  │              │      MybatisPlusConfig.java
+│  │  │              │      MyMetaObjectHandler.java
+│  │  │              │      
+│  │  │              ├─controller
+│  │  │              │      EmailController.java
+│  │  │              │      InboxController.java
+│  │  │              │      OpportunityController.java
+│  │  │              │      StatisticsController.java
+│  │  │              │      UserController.java
+│  │  │              │      
+│  │  │              ├─dto
+│  │  │              │      UpdatePasswordDTO.java
+│  │  │              │      
+│  │  │              ├─entity
+│  │  │              │      Email.java
+│  │  │              │      EmailRecord.java
+│  │  │              │      Opportunity.java
+│  │  │              │      User.java
+│  │  │              │      
+│  │  │              ├─mapper
+│  │  │              │      EmailMapper.java
+│  │  │              │      EmailRecordMapper.java
+│  │  │              │      OpportunityMapper.java
+│  │  │              │      UserMapper.java
+│  │  │              │      
+│  │  │              ├─model
+│  │  │              │      InboxEmail.java
+│  │  │              │      
+│  │  │              ├─repository
+│  │  │              │      InboxEmailRepository.java
+│  │  │              │      
+│  │  │              ├─service
+│  │  │              │  │  EmailRecordService.java
+│  │  │              │  │  InboxService.java
+│  │  │              │  │  OpportunityService.java
+│  │  │              │  │  UserService.java
+│  │  │              │  │  
+│  │  │              │  └─impl
+│  │  │              │          EmailRecordServiceImpl.java
+│  │  │              │          InboxServiceImpl.java
+│  │  │              │          OpportunityServiceImpl.java
+│  │  │              │          UserServiceImpl.java
+│  │  │              │          
+│  │  │              └─utils
+│  │  │                      AIOpportunityUtil.java
+│  │  │                      EmailParseUtil.java
+│  │  │                      EmailUtils.java
+│  │  │                      
+│  │  └─resources
+│  │      │  application.properties
+│  │      │  application.yml
+│  │      │  
+│  │      └─mapper
+│  │              UserMapper.xml
+│  │              
+│  └─test
+│      └─java
+│          └─com
+│              └─business
+│                  └─emailbusiness
+│                          EmailBusinessApplicationTests.java
+│                          
+└─target
+    ├─classes
+    │  │  application.properties
+    │  │  application.yml
+    │  │  
+    │  ├─com
+    │  │  └─business
+    │  │      └─emailbusiness
+    │  │          │  EmailBusinessApplication.class
+    │  │          │  
+    │  │          ├─common
+    │  │          │      Result$ResultBuilder.class
+    │  │          │      Result.class
+    │  │          │      
+    │  │          ├─config
+    │  │          │      CorsConfig.class
+    │  │          │      EmailReceiveConfig.class
+    │  │          │      MybatisPlusConfig.class
+    │  │          │      MyMetaObjectHandler.class
+    │  │          │      
+    │  │          ├─controller
+    │  │          │      EmailController.class
+    │  │          │      InboxController.class
+    │  │          │      OpportunityController.class
+    │  │          │      StatisticsController.class
+    │  │          │      UserController.class
+    │  │          │      
+    │  │          ├─dto
+    │  │          │      UpdatePasswordDTO.class
+    │  │          │      
+    │  │          ├─entity
+    │  │          │      Email.class
+    │  │          │      EmailRecord.class
+    │  │          │      Opportunity.class
+    │  │          │      User.class
+    │  │          │      
+    │  │          ├─mapper
+    │  │          │      EmailMapper.class
+    │  │          │      EmailRecordMapper.class
+    │  │          │      OpportunityMapper.class
+    │  │          │      UserMapper.class
+    │  │          │      
+    │  │          ├─model
+    │  │          │      InboxEmail$InboxEmailBuilder.class
+    │  │          │      InboxEmail.class
+    │  │          │      
+    │  │          ├─repository
+    │  │          │      InboxEmailRepository.class
+    │  │          │      
+    │  │          ├─service
+    │  │          │  │  EmailRecordService.class
+    │  │          │  │  InboxService.class
+    │  │          │  │  OpportunityService.class
+    │  │          │  │  UserService.class
+    │  │          │  │  
+    │  │          │  └─impl
+    │  │          │          EmailRecordServiceImpl.class
+    │  │          │          InboxServiceImpl.class
+    │  │          │          OpportunityServiceImpl.class
+    │  │          │          UserServiceImpl.class
+    │  │          │          
+    │  │          └─utils
+    │  │                  AIOpportunityUtil.class
+    │  │                  EmailParseUtil.class
+    │  │                  EmailUtils.class
+    │  │                  
+    │  └─mapper
+    │          UserMapper.xml
+    │          
+    └─generated-sources
+        └─annotations

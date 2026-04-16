@@ -1,0 +1,17 @@
+### 发送测试邮件
+POST http://localhost:8080/email/send
+Content-Type: application/json
+
+{
+  "sender": "2750168922@qq.com",
+  "recipient": "2450106810@qq.com",
+  "subject": "IDEA测试邮件",
+  "content": "这是用IDEA内置工具发送的测试邮件！",
+  "contentType": "TEXT"
+}
+
+### 查询收件人的邮件记录
+GET http://localhost:8080/email/recipient/2450106810@qq.com
+
+### 查询发件人的邮件记录
+GET http://localhost:8080/email/sender/2750168922@qq.com

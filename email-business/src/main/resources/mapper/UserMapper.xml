@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<!-- namespace 必须和 Mapper 接口全路径一致 -->
+<mapper namespace="com.business.emailbusiness.mapper.UserMapper">
+    <!-- 根据用户名查询用户 -->
+    <select id="selectByUsername" resultType="com.business.emailbusiness.entity.User">
+        SELECT id, username, password, email, nickname, create_time, update_time
+        FROM user
+        WHERE username = #{username}
+    </select>
+
+    <!-- 根据邮箱查询用户 -->
+    <select id="selectByEmail" resultType="com.business.emailbusiness.entity.User">
+        SELECT id, username, password, email, nickname, create_time, update_time
+        FROM user
+        WHERE email = #{email}
+    </select>
+</mapper>
